@@ -1,0 +1,130 @@
+body {
+  background: linear-gradient(to right, #ffe0ec, #e0f7ff);
+  font-family: 'Comic Neue', cursive;
+  text-align: center;
+  padding-top: 60px;
+  color: #333;
+}
+
+.container {
+  background: white;
+  padding: 30px;
+  margin: auto;
+  width: 360px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+  border-radius: 20px;
+  transition: transform 0.3s;
+}
+
+.container:hover {
+  transform: scale(1.01);
+}
+
+.chopper-img {
+  width: 120px;
+  border-radius: 100%;
+  margin-bottom: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+input {
+  display: block;
+  margin: 10px auto;
+  padding: 10px;
+  width: 90%;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+button {
+  margin-top: 10px;
+  padding: 10px 20px;
+  background-color: #ff7eb9;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+button:hover {
+  background-color: #ff5fa2;
+}
+
+.chat-log {
+  margin-top: 20px;
+  max-height: 250px;
+  overflow-y: auto;
+  text-align: left;
+  padding: 10px;
+  background: #f1f1f1;
+  border-radius: 10px;
+  font-size: 15px;
+}
+
+.user-msg {
+  margin: 10px 0;
+  background: #d1e7ff;
+  padding: 8px 12px;
+  border-radius: 12px;
+  width: fit-content;
+  max-width: 90%;
+}
+
+.bot-msg {
+  margin: 5px 0 20px 0;
+  background: #ffe0e0;
+  padding: 8px 12px;
+  border-radius: 12px;
+  width: fit-content;
+  max-width: 90%;
+}
+body.dark {
+  background: #1a1a1a;
+  color: #eee;
+}
+
+body.dark .container {
+  background: #2c2c2c;
+  color: #eee;
+}
+
+body.dark input,
+body.dark button {
+  background: #444;
+  color: #eee;
+  border-color: #666;
+}
+
+body.dark .chat-log {
+  background: #333;
+}
+
+body.dark .user-msg {
+  background: #265073;
+}
+
+body.dark .bot-msg {
+  background: #5d3a3a;
+}
+
+#darkModeToggle {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: #ccc;
+  color: #000;
+  padding: 5px 10px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+body.dark #darkModeToggle {
+  background: #444;
+  color: #eee;
+}
